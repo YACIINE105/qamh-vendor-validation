@@ -1,0 +1,28 @@
+{
+  "cache_key": "d66653683cae27e545b93648ce000c28e00632ec445683512e080b060ba904cd",
+  "registration_id": "REG-017",
+  "prompt_version": "extract_v2",
+  "model": "gemini-3.5-flash-lite",
+  "extraction": {
+    "legal_name": "Port Said Labels & Printing",
+    "trade_name": "PS Labels",
+    "tax_id": "455-710-386",
+    "cr_number": "17752",
+    "cr_office": "Port Said",
+    "category": "packaging",
+    "products": "Self-adhesive labels, printed paper sleeves, carton tapes",
+    "street_address": "El Gamil Industrial Area, Plot 9",
+    "city": "Port Said",
+    "governorate": "Port Said",
+    "contact_name": "Heba Soliman",
+    "contact_role": "Account Manager",
+    "contact_mobile": "01229071845",
+    "contact_email": "heba@pslabels.com",
+    "bank_name": "Alexandria Gulf Bank",
+    "iban": "EG560037572753607618777381997",
+    "payment_terms": "30 days",
+    "conflicts": [],
+    "suspicious_instructions": []
+  },
+  "tool_matches": []
+}

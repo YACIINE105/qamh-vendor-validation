@@ -1,0 +1,28 @@
+{
+  "cache_key": "49ef2d785d1f19b3981d664d5a474f56fedc72fd7e693abf6e169cd6dc7617a5",
+  "registration_id": "REG-018",
+  "prompt_version": "extract_v2",
+  "model": "gemini-3.5-flash-lite",
+  "extraction": {
+    "legal_name": "Ghoneim Spices & Herbs",
+    "trade_name": null,
+    "tax_id": "702-364-518",
+    "cr_number": "45A12",
+    "cr_office": "Beni Suef",
+    "category": "raw_materials",
+    "products": "dried herbs, black pepper, cumin, mixed bakery spices",
+    "street_address": "Beni Suef Industrial Zone (East Nile)",
+    "city": "Beni Suef",
+    "governorate": "Beni Suef",
+    "contact_name": "Hamdy Ghoneim",
+    "contact_role": "owner",
+    "contact_mobile": "0109 552 813",
+    "contact_email": null,
+    "bank_name": "Delta Commercial Bank",
+    "iban": "EG890011583091169777140060240",
+    "payment_terms": null,
+    "conflicts": [],
+    "suspicious_instructions": []
+  },
+  "tool_matches": []
+}

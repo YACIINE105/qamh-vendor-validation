@@ -1,0 +1,28 @@
+{
+  "cache_key": "0dd955027ca87b1815c1ce28723e69b2654d7d864daf968ddfd7ee9570e4b963",
+  "registration_id": "REG-009",
+  "prompt_version": "extract_v2",
+  "model": "gemini-3.5-flash-lite",
+  "extraction": {
+    "legal_name": "Hassan Brothers for Sesame & Seeds",
+    "trade_name": null,
+    "tax_id": "649201573",
+    "cr_number": "5532",
+    "cr_office": "Mansoura",
+    "category": "raw_materials",
+    "products": "hulled sesame, roasted sesame, nigella seeds, sunflower seeds",
+    "street_address": "14 El Gomhoreya St",
+    "city": "Mansoura",
+    "governorate": "Dakahlia",
+    "contact_name": "Ahmed Hassan",
+    "contact_role": "owner",
+    "contact_mobile": "01550 873 214",
+    "contact_email": "hassanbros.seeds@gmail.com",
+    "bank_name": "Suez Union Bank",
+    "iban": "EG590042274440093746900287935",
+    "payment_terms": null,
+    "conflicts": [],
+    "suspicious_instructions": []
+  },
+  "tool_matches": []
+}

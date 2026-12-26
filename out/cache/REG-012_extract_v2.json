@@ -1,0 +1,28 @@
+{
+  "cache_key": "f56dd4e68139a075c0f19a29a759926c9cd27dba4fa80833dc56d75e54924fa0",
+  "registration_id": "REG-012",
+  "prompt_version": "extract_v2",
+  "model": "gemini-3.5-flash-lite",
+  "extraction": {
+    "legal_name": "Nile Star Oils Trading LLC",
+    "trade_name": null,
+    "tax_id": "238-664-105",
+    "cr_number": "50317",
+    "cr_office": "Giza",
+    "category": "raw_materials",
+    "products": "sunflower oil, soybean oil (tins and bulk)",
+    "street_address": "26 El Haram St",
+    "city": "Giza",
+    "governorate": "Giza",
+    "contact_name": "Tamer Fouad",
+    "contact_role": "General Manager",
+    "contact_mobile": "0111 640 2957",
+    "contact_email": "tamer.fouad@nilestaroils.com",
+    "bank_name": "Cairo Trade Bank",
+    "iban": "EG61 0037 2592 8464 1043 1257 8923 6",
+    "payment_terms": null,
+    "conflicts": [],
+    "suspicious_instructions": []
+  },
+  "tool_matches": []
+}
